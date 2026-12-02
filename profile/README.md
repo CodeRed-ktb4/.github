@@ -12,7 +12,7 @@
 | Ezra | 팀원 | [@seheon99](https://github.com/seheon99) |
 | Rain | 팀원 | [@rlaekdus75](https://github.com/rlaekdus75) |
 | Emet | 팀원 | [@Sen-Yu](https://github.com/Sen-Yu) |
-| Luke | 팀원 | [@Sen-Yu](https://github.com/LookImLuke) |
+| Luke | 팀원 | [@LookImLuke](https://github.com/LookImLuke) |
 
 
 
